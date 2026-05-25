@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus Robotics — autonomous systems, industrial automation, and next-generation robotics research.">
+  <title>Nexus Robotics | Engineering the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="logo">
+        <span class="logo-icon">◈</span>
+        Nexus<span class="logo-accent">Robotics</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#domains">Domains</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#tech">Technology</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <p class="hero-tag">Autonomous Systems · 2026</p>
+        <h1 class="hero-title">
+          Machines that <span class="highlight">think</span>,<br>
+          move, and adapt.
+        </h1>
+        <p class="hero-desc">
+          We design and deploy intelligent robots for manufacturing,
+          logistics, exploration, and human collaboration.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#about" class="btn btn-outline">Our Mission</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="120">0</span>
+            <span class="stat-label">Robots Deployed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="18">0</span>
+            <span class="stat-label">Countries</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="99">0</span>
+            <span class="stat-label">% Uptime</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-robot" aria-hidden="true">
+        <div class="robot-arm">
+          <div class="joint base"></div>
+          <div class="segment seg-1"></div>
+          <div class="joint"></div>
+          <div class="segment seg-2"></div>
+          <div class="joint"></div>
+          <div class="gripper"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Us</span>
+          <h2>Bridging hardware and intelligence</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Nexus Robotics was founded to close the gap between laboratory
+              breakthroughs and real-world automation. Our teams combine
+              mechanical engineering, computer vision, and reinforcement learning
+              to build systems that work reliably in unpredictable environments.
+            </p>
+            <p>
+              From warehouse pick-and-place arms to autonomous inspection drones,
+              every platform shares a unified software stack — faster iteration,
+              safer deployments, and measurable ROI for our partners.
+            </p>
+          </div>
+          <div class="about-cards">
+            <article class="card">
+              <div class="card-icon">⚙</div>
+              <h3>Precision Engineering</h3>
+              <p>Sub-millimeter repeatability across industrial and surgical applications.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">◎</div>
+              <h3>Perception Stack</h3>
+              <p>LiDAR, depth cameras, and sensor fusion for 360° situational awareness.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">⟁</div>
+              <h3>Safe Collaboration</h3>
+              <p>Force-limited cobots designed to work alongside human teams.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section domains" id="domains">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Domains</span>
+          <h2>Where our robots operate</h2>
+        </div>
+        <div class="domain-grid">
+          <article class="domain-card" data-domain="industrial">
+            <span class="domain-num">01</span>
+            <h3>Industrial Automation</h3>
+            <p>Assembly lines, welding cells, and quality inspection with 24/7 throughput.</p>
+          </article>
+          <article class="domain-card" data-domain="logistics">
+            <span class="domain-num">02</span>
+            <h3>Logistics & Warehousing</h3>
+            <p>AMRs, palletizers, and sortation systems that scale with demand spikes.</p>
+          </article>
+          <article class="domain-card" data-domain="field">
+            <span class="domain-num">03</span>
+            <h3>Field & Exploration</h3>
+            <p>Rugged rovers and drones for mining, agriculture, and disaster response.</p>
+          </article>
+          <article class="domain-card" data-domain="service">
+            <span class="domain-num">04</span>
+            <h3>Service Robotics</h3>
+            <p>Delivery bots, sanitization units, and hospitality assistants.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Projects</span>
+          <h2>Featured platforms</h2>
+        </div>
+        <div class="project-tabs" role="tablist">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="atlas">Atlas-X7</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="swift">Swift AMR</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="horizon">Horizon Drone</button>
+        </div>
+        <div class="project-panels">
+          <article class="project-panel active" id="atlas" role="tabpanel">
+            <div class="project-visual atlas-visual"></div>
+            <div class="project-info">
+              <h3>Atlas-X7 Cobot</h3>
+              <p>7-axis collaborative arm with 14 kg payload and integrated force sensing for delicate assembly tasks.</p>
+              <ul class="project-specs">
+                <li><strong>Reach:</strong> 1.3 m</li>
+                <li><strong>Cycle time:</strong> 0.8 s pick-place</li>
+                <li><strong>Certification:</strong> ISO 10218 / TS 15066</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-panel" id="swift" role="tabpanel" hidden>
+            <div class="project-visual swift-visual"></div>
+            <div class="project-info">
+              <h3>Swift Autonomous Mobile Robot</h3>
+              <p>Fleet-ready AMR with SLAM navigation, dynamic obstacle avoidance, and cloud fleet orchestration.</p>
+              <ul class="project-specs">
+                <li><strong>Payload:</strong> 500 kg</li>
+                <li><strong>Speed:</strong> 2.0 m/s</li>
+                <li><strong>Battery:</strong> 12 h continuous</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-panel" id="horizon" role="tabpanel" hidden>
+            <div class="project-visual horizon-visual"></div>
+            <div class="project-info">
+              <h3>Horizon Inspection Drone</h3>
+              <p>Beyond-visual-line-of-sight capable UAV for infrastructure, pipeline, and solar farm inspection.</p>
+              <ul class="project-specs">
+                <li><strong>Flight time:</strong> 45 min</li>
+                <li><strong>Camera:</strong> 4K + thermal</li>
+                <li><strong>AI:</strong> Onboard defect detection</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tech" id="tech">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Technology</span>
+          <h2>Core stack</h2>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-item">
+            <h4>ROS 2</h4>
+            <p>Distributed middleware for modular robot software.</p>
+          </div>
+          <div class="tech-item">
+            <h4>Sim-to-Real</h4>
+            <p>Isaac Sim and Gazebo for rapid policy validation.</p>
+          </div>
+          <div class="tech-item">
+            <h4>Edge AI</h4>
+            <p>NVIDIA Jetson and custom ASIC inference at the edge.</p>
+          </div>
+          <div class="tech-item">
+            <h4>Digital Twin</h4>
+            <p>Live telemetry mirrors for predictive maintenance.</p>
+          </div>
+          <div class="tech-item">
+            <h4>5G / Private LTE</h4>
+            <p>Low-latency teleoperation and fleet coordination.</p>
+          </div>
+          <div class="tech-item">
+            <h4>Safety PLC</h4>
+            <p>Hardware-enforced e-stop and zone monitoring.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <span class="section-tag">Contact</span>
+            <h2>Start your automation journey</h2>
+            <p>Tell us about your facility, throughput goals, and timeline. Our engineers respond within one business day.</p>
+            <address>
+              <p>📍 4200 Innovation Drive, San Jose, CA</p>
+              <p>✉ <a href="mailto:hello@nexusrobotics.io">hello@nexusrobotics.io</a></p>
+              <p>☎ +1 (408) 555-0142</p>
+            </address>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Jane Smith">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="jane@company.com">
+            </div>
+            <div class="form-group">
+              <label for="interest">Area of interest</label>
+              <select id="interest" name="interest">
+                <option value="industrial">Industrial Automation</option>
+                <option value="logistics">Logistics</option>
+                <option value="field">Field Robotics</option>
+                <option value="service">Service Robotics</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Describe your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">◈</span>
+        Nexus<span class="logo-accent">Robotics</span>
+      </a>
+      <p class="footer-copy">&copy; 2026 Nexus Robotics. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
